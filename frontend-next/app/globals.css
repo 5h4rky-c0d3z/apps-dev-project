@@ -1,0 +1,114 @@
+/* The original Re-Pair CSS supplies the existing reset, layout and typography. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --nova-background: oklch(1 0 0);
+  --nova-foreground: oklch(0.145 0 0);
+  --nova-card: oklch(1 0 0);
+  --nova-card-foreground: oklch(0.145 0 0);
+  --nova-popover: oklch(1 0 0);
+  --nova-popover-foreground: oklch(0.145 0 0);
+  --nova-primary: oklch(0.205 0 0);
+  --nova-primary-foreground: oklch(0.985 0 0);
+  --nova-secondary: oklch(0.97 0 0);
+  --nova-secondary-foreground: oklch(0.205 0 0);
+  --nova-muted: oklch(0.97 0 0);
+  --nova-muted-foreground: oklch(0.556 0 0);
+  --nova-accent: oklch(0.97 0 0);
+  --nova-accent-foreground: oklch(0.205 0 0);
+  --nova-destructive: oklch(0.577 0.245 27.325);
+  --nova-border: oklch(0.922 0 0);
+  --nova-input: oklch(0.922 0 0);
+  --nova-ring: oklch(0.708 0 0);
+  --nova-chart-1: oklch(0.87 0 0);
+  --nova-chart-2: oklch(0.556 0 0);
+  --nova-chart-3: oklch(0.439 0 0);
+  --nova-chart-4: oklch(0.371 0 0);
+  --nova-chart-5: oklch(0.269 0 0);
+  --nova-radius: 0.625rem;
+  --nova-sidebar: oklch(0.985 0 0);
+  --nova-sidebar-foreground: oklch(0.145 0 0);
+  --nova-sidebar-primary: oklch(0.205 0 0);
+  --nova-sidebar-primary-foreground: oklch(0.985 0 0);
+  --nova-sidebar-accent: oklch(0.97 0 0);
+  --nova-sidebar-accent-foreground: oklch(0.205 0 0);
+  --nova-sidebar-border: oklch(0.922 0 0);
+  --nova-sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --nova-background: oklch(0.145 0 0);
+  --nova-foreground: oklch(0.985 0 0);
+  --nova-card: oklch(0.205 0 0);
+  --nova-card-foreground: oklch(0.985 0 0);
+  --nova-popover: oklch(0.205 0 0);
+  --nova-popover-foreground: oklch(0.985 0 0);
+  --nova-primary: oklch(0.922 0 0);
+  --nova-primary-foreground: oklch(0.205 0 0);
+  --nova-secondary: oklch(0.269 0 0);
+  --nova-secondary-foreground: oklch(0.985 0 0);
+  --nova-muted: oklch(0.269 0 0);
+  --nova-muted-foreground: oklch(0.708 0 0);
+  --nova-accent: oklch(0.269 0 0);
+  --nova-accent-foreground: oklch(0.985 0 0);
+  --nova-destructive: oklch(0.704 0.191 22.216);
+  --nova-border: oklch(1 0 0 / 10%);
+  --nova-input: oklch(1 0 0 / 15%);
+  --nova-ring: oklch(0.556 0 0);
+  --nova-chart-1: oklch(0.87 0 0);
+  --nova-chart-2: oklch(0.556 0 0);
+  --nova-chart-3: oklch(0.439 0 0);
+  --nova-chart-4: oklch(0.371 0 0);
+  --nova-chart-5: oklch(0.269 0 0);
+  --nova-sidebar: oklch(0.205 0 0);
+  --nova-sidebar-foreground: oklch(0.985 0 0);
+  --nova-sidebar-primary: oklch(0.488 0.243 264.376);
+  --nova-sidebar-primary-foreground: oklch(0.985 0 0);
+  --nova-sidebar-accent: oklch(0.269 0 0);
+  --nova-sidebar-accent-foreground: oklch(0.985 0 0);
+  --nova-sidebar-border: oklch(1 0 0 / 10%);
+  --nova-sidebar-ring: oklch(0.556 0 0);
+}
+
+@theme inline {
+  --color-background: var(--nova-background);
+  --color-foreground: var(--nova-foreground);
+  --color-card: var(--nova-card);
+  --color-card-foreground: var(--nova-card-foreground);
+  --color-popover: var(--nova-popover);
+  --color-popover-foreground: var(--nova-popover-foreground);
+  --color-primary: var(--nova-primary);
+  --color-primary-foreground: var(--nova-primary-foreground);
+  --color-secondary: var(--nova-secondary);
+  --color-secondary-foreground: var(--nova-secondary-foreground);
+  --color-muted: var(--nova-muted);
+  --color-muted-foreground: var(--nova-muted-foreground);
+  --color-accent: var(--nova-accent);
+  --color-accent-foreground: var(--nova-accent-foreground);
+  --color-destructive: var(--nova-destructive);
+  --color-border: var(--nova-border);
+  --color-input: var(--nova-input);
+  --color-ring: var(--nova-ring);
+  --color-chart-1: var(--nova-chart-1);
+  --color-chart-2: var(--nova-chart-2);
+  --color-chart-3: var(--nova-chart-3);
+  --color-chart-4: var(--nova-chart-4);
+  --color-chart-5: var(--nova-chart-5);
+  --color-sidebar: var(--nova-sidebar);
+  --color-sidebar-foreground: var(--nova-sidebar-foreground);
+  --color-sidebar-primary: var(--nova-sidebar-primary);
+  --color-sidebar-primary-foreground: var(--nova-sidebar-primary-foreground);
+  --color-sidebar-accent: var(--nova-sidebar-accent);
+  --color-sidebar-accent-foreground: var(--nova-sidebar-accent-foreground);
+  --color-sidebar-border: var(--nova-sidebar-border);
+  --color-sidebar-ring: var(--nova-sidebar-ring);
+  --radius-sm: calc(var(--nova-radius) - 4px);
+  --radius-md: calc(var(--nova-radius) - 2px);
+  --radius-lg: var(--nova-radius);
+  --radius-xl: calc(var(--nova-radius) + 4px);
+}
